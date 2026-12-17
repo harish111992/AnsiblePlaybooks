@@ -1,0 +1,7 @@
+[servers]
+10.131.20.1 ansible_host=test #Regular servers
+
+[mind:childern]
+hosts
+[hosts]
+10.190.3.4 ansible_host=mindtest #Mind servers
